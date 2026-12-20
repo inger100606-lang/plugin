@@ -1,0 +1,20 @@
+name: CustomSurvival
+version: 1.0.0
+main: com.example.customsurvival.CustomSurvivalPlugin
+api-version: "1.21"
+description: 청크 구매/보호, 인챈트 합성, 경험치 규칙 등 커스텀 서바이벌 플러그인
+
+commands:
+  chunkbuy:
+    description: 현재 서 있는 청크를 다이아몬드 32개로 구매합니다.
+    aliases: [청크구매]
+    usage: /<command>
+  chunkmanage:
+    description: 내 청크에서 다른 플레이어에게 허용할 행동을 설정합니다.
+    aliases: [청크관리]
+    usage: /<command>
+
+permissions:
+  customsurvival.bypass:
+    description: 다른 사람의 청크 보호를 무시합니다.
+    default: op
